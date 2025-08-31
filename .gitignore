@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# Logs
+logs/
+*.log
+
+# Config / secrets (sensitive files)
+agent/config/zones.json
+agent/config/*.key
+agent/config/*.pem
+agent/config/*.jwt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*.old
+*.orig
+
+# Python profiler / coverage / testing
+.coverage
+.tox/
+.pytest_cache/
+htmlcov/
+*.cover
+*.coverage.*
+
+# Misc
+*.env
+.env.*
